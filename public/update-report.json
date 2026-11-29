@@ -1277,13 +1277,13 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "📛公众号:挺好分享",
+      "name": "📛公众号:挺好仓库（最新版）",
       "api": "http://ztha.top/TVBox/csp_DouDouGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "📛我的云盘┃我配置",
+      "name": "🗂我的云盘┃配置",
       "api": "http://ztha.top/TVBox/csp_MyDriveGuard",
       "reason": "not a direct CMS/VOD API"
     },
@@ -1295,38 +1295,50 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🚀叨观荐影┃预告片",
+      "name": "🚀荐影┃预告片",
       "api": "http://ztha.top/TVBox/csp_YGPGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🎙️易听音乐┃带歌词",
+      "name": "🎮一直播┃直播",
+      "api": "http://ztha.top/TVBox/csp_AllliveGuard",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://ztha.top/TVBox/thdjk.json",
+      "name": "🎙️易听┃音乐",
       "api": "http://ztha.top/TVBox/csp_MusicGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "💡聚剧剧┃四盘",
+      "name": "♻️爱刷┃短视",
+      "api": "http://ztha.top/TVBox/csp_SsspGuard",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://ztha.top/TVBox/thdjk.json",
+      "name": "💡聚剧┃四盘",
       "api": "http://ztha.top/TVBox/csp_SeedhubGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🎈聚盘搜┃四盘",
-      "api": "http://ztha.top/TVBox/csp_S_zpsGuard",
+      "name": "🦊粤迷┃港剧",
+      "api": "http://ztha.top/TVBox/csp_MaiDuiDuiGuard",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://ztha.top/TVBox/thdjk.json",
+      "name": "🐱韩迷┃外剧",
+      "api": "http://ztha.top/TVBox/csp_HanquanGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
       "name": "🌞光影┃不卡",
       "api": "http://ztha.top/TVBox/csp_T4Guard",
-      "reason": "not a direct CMS/VOD API"
-    },
-    {
-      "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "👒原创┃不卡",
-      "api": "http://ztha.top/TVBox/csp_YCyzGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -1355,8 +1367,8 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🥝荐片┃不卡",
-      "api": "http://ztha.top/TVBox/csp_JPJGuard",
+      "name": "🥜花生┃不卡",
+      "api": "http://ztha.top/TVBox/csp_HuashuGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -1379,26 +1391,26 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
+      "name": "🍊橘猫┃多线",
+      "api": "http://ztha.top/TVBox/csp_JumiTvGuard",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://ztha.top/TVBox/thdjk.json",
       "name": "📺热播┃多线",
       "api": "http://ztha.top/TVBox/csp_AppTTGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🌸茉莉┃多线",
-      "api": "http://ztha.top/TVBox/csp_AppSxGuard",
+      "name": "☁️风云┃多线",
+      "api": "http://ztha.top/TVBox/csp_FyGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🦊播客┃多线",
-      "api": "http://ztha.top/TVBox/csp_AppSxGuard",
-      "reason": "not a direct CMS/VOD API"
-    },
-    {
-      "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🐻剧圈┃多线",
-      "api": "http://ztha.top/TVBox/csp_AppSxGuard",
+      "name": "🥝荐片┃多线",
+      "api": "http://ztha.top/TVBox/csp_JPJGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -1415,8 +1427,8 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🦉咕咕┃动漫",
-      "api": "http://ztha.top/TVBox/csp_AppSxGuard",
+      "name": "❤️AI剧┃弹幕",
+      "api": "http://ztha.top/TVBox/csp_AiDjGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -1427,19 +1439,13 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🐾日本┃动漫",
-      "api": "http://ztha.top/TVBox/csp_Anime1Guard",
-      "reason": "not a direct CMS/VOD API"
-    },
-    {
-      "source": "http://ztha.top/TVBox/thdjk.json",
       "name": "⚽八八┃看球",
       "api": "http://ztha.top/TVBox/csp_KanqiuGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🏀多多┃看球",
+      "name": "🏀多多┃回放",
       "api": "http://ztha.top/TVBox/csp_DoubaoGuard",
       "reason": "not a direct CMS/VOD API"
     },
@@ -1451,12 +1457,6 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🎮一直播┃直播",
-      "api": "http://ztha.top/TVBox/csp_AllliveGuard",
-      "reason": "not a direct CMS/VOD API"
-    },
-    {
-      "source": "http://ztha.top/TVBox/thdjk.json",
       "name": "🎶明星┃MV",
       "api": "http://ztha.top/TVBox/csp_BiliGuard",
       "reason": "not a direct CMS/VOD API"
@@ -1464,7 +1464,7 @@
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
       "name": "🎧有声┃小说",
-      "api": "http://ztha.top/TVBox/csp_Tingshu275Guard",
+      "api": "http://ztha.top/TVBox/csp_YueTingGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -1487,19 +1487,19 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🍄抠抠┃搜搜",
-      "api": "http://ztha.top/TVBox/csp_KkSsGuard",
+      "name": "🎈盘搜┃四盘",
+      "api": "http://ztha.top/TVBox/csp_S_zpsGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🌈优汐┃搜搜",
-      "api": "http://ztha.top/TVBox/csp_UuSsGuard",
+      "name": "🦋易搜┃四盘",
+      "api": "http://ztha.top/TVBox/csp_S_zpsGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🐟盘她┃夸父",
+      "name": "🐌盘她┃夸父",
       "api": "http://ztha.top/TVBox/csp_YpanSoGuard",
       "reason": "not a direct CMS/VOD API"
     },
@@ -1511,8 +1511,14 @@
     },
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
-      "name": "🛴手机┃推送",
-      "api": "http://ztha.top/TVBox/csp_PushGuard",
+      "name": "🌶️抠抠┃搜搜",
+      "api": "http://ztha.top/TVBox/csp_KkSsGuard",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://ztha.top/TVBox/thdjk.json",
+      "name": "🌈优汐┃搜搜",
+      "api": "http://ztha.top/TVBox/csp_UuSsGuard",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -1548,6 +1554,12 @@
     {
       "source": "http://ztha.top/TVBox/thdjk.json",
       "name": "📚初中┃课堂",
+      "api": "http://ztha.top/TVBox/csp_BiliGuard",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://ztha.top/TVBox/thdjk.json",
+      "name": "📚高中┃课堂",
       "api": "http://ztha.top/TVBox/csp_BiliGuard",
       "reason": "not a direct CMS/VOD API"
     },
@@ -4687,7 +4699,7 @@
     },
     {
       "url": "https://d.kstore.dev/download/17520/tvbox/2026310jm.json",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "url": "https://codeberg.org/pider/spider/raw/branch/main/%E9%99%86%E6%88%90.json",
@@ -4903,7 +4915,7 @@
     },
     {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/yyfxz/qqtv/main/夜猫子.json",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: NOT FOUND"
     },
     {
       "url": "https://weixine.net/ysc.json",
