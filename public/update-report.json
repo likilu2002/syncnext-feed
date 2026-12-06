@@ -4723,7 +4723,7 @@
     },
     {
       "url": "https://8815.kstore.vip/tvbox/Ace",
-      "error": "HTTP Error 502: Bad Gateway"
+      "error": "The read operation timed out"
     },
     {
       "url": "https://7337.kstore.vip/tw.json",
