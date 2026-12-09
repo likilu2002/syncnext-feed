@@ -4871,7 +4871,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
-      "error": "Extra data: line 1 column 17 (char 16)"
+      "error": "Extra data: line 1 column 16 (char 15)"
     },
     {
       "url": "https://fmbox.cc",
@@ -4915,7 +4915,7 @@
     },
     {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/yyfxz/qqtv/main/夜猫子.json",
-      "error": "HTTP Error 404: NOT FOUND"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "url": "https://weixine.net/ysc.json",
