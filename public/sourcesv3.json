@@ -270,6 +270,15 @@
     "note": "TVBox import: 量子"
   },
   {
+    "id": "e1e8aab8-15aa-5a88-9839-edb226a88fe5",
+    "Top": false,
+    "Priority": 520000,
+    "Search": true,
+    "name": "量子┃App",
+    "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/?ac=list",
+    "note": "TVBox import: 量子资源"
+  },
+  {
     "id": "5e823d87-c297-5553-99ec-d81c0fb4c00c",
     "Top": false,
     "Priority": 520000,

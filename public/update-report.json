@@ -1,5 +1,5 @@
 {
-  "total": 48,
+  "total": 49,
   "fetched": [
     "https://gist.githubusercontent.com/kenchar/b645b12150ccfa98a438824787c875e4/raw/sourcesv3.json",
     "https://raw.githubusercontent.com/2124662895/2026cbdva/main/xfnn.json",
@@ -8,6 +8,7 @@
     "http://cnmb.cc.cd/jk/xnf.json",
     "https://www.252035.xyz/z/FongMi.json",
     "https://www.252035.xyz/p/jsm.json",
+    "http://tv.4kbox.top/4k/index.php",
     "https://gitlab.com/dokiss/tvbox/-/raw/main/%E5%9C%A5%E5%BF%88.json",
     "https://gitlink.org.cn/api/hailin/aishangtv5/raw/tvbox/aishang.json?ref=master",
     "http://ztha.top/TVBox/thdjk.json",
@@ -23,8 +24,8 @@
     },
     {
       "url": "https://wget.la/https://github.com/2124662895/2026cbdva/blob/main/xfnn.json",
-      "count": 9,
-      "configs": 6
+      "count": 10,
+      "configs": 7
     },
     {
       "url": "https://gitlab.com/dokiss/tvbox/-/raw/main/%E5%9C%A5%E5%BF%88.json",
@@ -1273,6 +1274,192 @@
       "source": "https://www.252035.xyz/p/jsm.json",
       "name": "🐼️┃电视┃直播",
       "api": "https://www.252035.xyz/p/lib/live2vod.js",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "豆瓣┃推荐 小草最新口令526E 44XC，网址 xm555.tv",
+      "api": "http://tv.4kbox.top/4k/csp_Douban",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "软件大全下载",
+      "api": "http://tv.4kbox.top/4k/csp_Market",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "八戒┃App",
+      "api": "http://tv.4kbox.top/4k/csp_Tounimabi",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "瓜子┃APP",
+      "api": "http://tv.4kbox.top/4k/csp_Gz360",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "星芽┃短剧",
+      "api": "http://tv.4kbox.top/4k/csp_AppXY",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "金牌┃高清",
+      "api": "http://tv.4kbox.top/4k/csp_Jpys",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "柠檬┃App",
+      "api": "http://tv.4kbox.top/4k/csp_Nmvod",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "农民┃App",
+      "api": "http://tv.4kbox.top/4k/csp_Wwys",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "热播┃App",
+      "api": "http://tv.4kbox.top/4k/csp_AppRJ",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "播库┃App",
+      "api": "http://tv.4kbox.top/4k/csp_Duboku",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "️移动App",
+      "api": "http://tv.4kbox.top/4k/csp_Yidong4K",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "瓜子┃体育",
+      "api": "http://tv.4kbox.top/4k/csp_GuaziTY",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "酷酷┃音乐",
+      "api": "http://tv.4kbox.top/4k/csp_KuKuMusic",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "虎牙斗鱼┃直播",
+      "api": "http://tv.4kbox.top/4k/csp_YXZB",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️合集┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️软件┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️大全┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️音乐┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️美食┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️戏曲┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️学习┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️女团┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️体育┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️儿童┃哔哩",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️小学┃课堂",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️初中┃课堂",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🅱️高中┃课堂",
+      "api": "http://tv.4kbox.top/4k/csp_Bili",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🚑急救｜教学",
+      "api": "http://tv.4kbox.top/4k/csp_FirstAid",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "呦呦｜DJ",
+      "api": "http://tv.4kbox.top/4k/csp_Djuu",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "🌸戏曲｜多多",
+      "api": "http://tv.4kbox.top/4k/csp_AppLY",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "http://tv.4kbox.top/4k/index.php",
+      "name": "请勿相信视频中广告",
+      "api": "http://tv.4kbox.top/4k/csp_XPath",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -4723,7 +4910,7 @@
     },
     {
       "url": "https://8815.kstore.vip/tvbox/Ace",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "url": "https://7337.kstore.vip/tw.json",
@@ -4788,10 +4975,6 @@
     {
       "url": "http://tvbox.王二小放牛娃.top",
       "error": "Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "url": "http://tv.4kbox.top/4k/index.php",
-      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://gitee.com/wynp/ys/raw/master/yc.json",
@@ -4915,7 +5098,7 @@
     },
     {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/yyfxz/qqtv/main/夜猫子.json",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 404: NOT FOUND"
     },
     {
       "url": "https://weixine.net/ysc.json",
