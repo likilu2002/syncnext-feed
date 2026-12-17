@@ -4938,7 +4938,7 @@
     },
     {
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Temporarily"
     },
     {
       "url": "http://jiduo.3116598.xyz",
@@ -5102,7 +5102,7 @@
     },
     {
       "url": "https://weixine.net/ysc.json",
-      "error": "<urlopen error _ssl.c:1129: The handshake operation timed out>"
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "https://gitee.com/hyxuan_admin/xnf/raw/master/xnf.json",
