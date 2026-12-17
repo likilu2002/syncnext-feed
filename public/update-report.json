@@ -5054,7 +5054,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
-      "error": "Extra data: line 1 column 16 (char 15)"
+      "error": "Extra data: line 1 column 20 (char 19)"
     },
     {
       "url": "https://fmbox.cc",
@@ -5102,7 +5102,7 @@
     },
     {
       "url": "https://weixine.net/ysc.json",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "<urlopen error _ssl.c:1129: The handshake operation timed out>"
     },
     {
       "url": "https://gitee.com/hyxuan_admin/xnf/raw/master/xnf.json",
