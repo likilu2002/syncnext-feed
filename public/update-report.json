@@ -144,7 +144,7 @@
     },
     {
       "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "至臻｜4K",
+      "name": "闪电｜4K",
       "api": "https://11405.kstore.space/xiaye/csp_PanWebShare",
       "reason": "not a direct CMS/VOD API"
     },
@@ -156,32 +156,38 @@
     },
     {
       "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "欧哥｜4K",
-      "api": "https://11405.kstore.space/xiaye/csp_PanWebShare",
-      "reason": "not a direct CMS/VOD API"
-    },
-    {
-      "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "二小｜4K",
-      "api": "https://11405.kstore.space/xiaye/csp_PanWebShare",
-      "reason": "not a direct CMS/VOD API"
-    },
-    {
-      "source": "https://11405.kstore.space/xiaye/qk4k.json",
       "name": "虎斑｜4K",
       "api": "https://11405.kstore.space/xiaye/csp_PanWebShare",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "夸父｜4K",
-      "api": "https://11405.kstore.space/xiaye/csp_PanWebShareKF",
+      "name": "花卷｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_PanWebShareHJ",
       "reason": "not a direct CMS/VOD API"
     },
     {
       "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "123｜4K",
-      "api": "https://11405.kstore.space/xiaye/csp_PanWebShare123",
+      "name": "种子｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_SeedHub",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "https://11405.kstore.space/xiaye/qk4k.json",
+      "name": "七味｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_Qiwei",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "https://11405.kstore.space/xiaye/qk4k.json",
+      "name": "立播｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_Libvio",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "https://11405.kstore.space/xiaye/qk4k.json",
+      "name": "搬运｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_BanYunDao",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -192,8 +198,26 @@
     },
     {
       "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "人人｜4K",
-      "api": "https://11405.kstore.space/xiaye/csp_RenRen",
+      "name": "茉莉｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_HDmoli",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "https://11405.kstore.space/xiaye/qk4k.json",
+      "name": "泡沫｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_Pomo",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "https://11405.kstore.space/xiaye/qk4k.json",
+      "name": "爱盼｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_AiPan",
+      "reason": "not a direct CMS/VOD API"
+    },
+    {
+      "source": "https://11405.kstore.space/xiaye/qk4k.json",
+      "name": "移动｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_Yidong4K",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -210,14 +234,8 @@
     },
     {
       "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "趣盘｜4K",
-      "api": "https://11405.kstore.space/xiaye/csp_PanWebQu",
-      "reason": "not a direct CMS/VOD API"
-    },
-    {
-      "source": "https://11405.kstore.space/xiaye/qk4k.json",
-      "name": "盘他｜4k",
-      "api": "https://11405.kstore.space/xiaye/csp_YD",
+      "name": "卡卡｜4K",
+      "api": "https://11405.kstore.space/xiaye/csp_KKPan",
       "reason": "not a direct CMS/VOD API"
     },
     {
@@ -4878,7 +4896,7 @@
     },
     {
       "url": "http://154.36.173.40/tgyg/bbm.json",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "http://rihou.cc:88/demo.php",
@@ -4962,7 +4980,7 @@
     },
     {
       "url": "http://hb.小虎斑.site:25252/仅供测试",
-      "error": "timed out"
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "https://xn--jggj-wn6lw489o.v.nxog.top/apia?id=3",
@@ -5098,7 +5116,7 @@
     },
     {
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/yyfxz/qqtv/main/夜猫子.json",
-      "error": "HTTP Error 404: NOT FOUND"
+      "error": "The read operation timed out"
     },
     {
       "url": "https://weixine.net/ysc.json",
