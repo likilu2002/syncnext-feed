@@ -4956,7 +4956,7 @@
     },
     {
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
-      "error": "HTTP Error 429: Too Many Requests"
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "http://jiduo.3116598.xyz",
@@ -5024,7 +5024,7 @@
     },
     {
       "url": "http://我不是.摸鱼儿.com",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "url": "https://cdn.gitmirror.com/gl/duomv/dzhipy/main/index.json",
@@ -5104,7 +5104,7 @@
     },
     {
       "url": "https://www.xn--rgv465a.top/无界线路禁止贩卖",
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "<urlopen error timed out>"
     },
     {
       "url": "http://52pan.top:81/api/v3/file/get/174964/%E5%90%BE%E7%88%B1%E8%AF%84%E6%B5%8B.m3u?sign=rPssLoffquDXszCARt6UNF8MobSa1FA27XomzOluJBY%3D%3A0",
