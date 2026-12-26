@@ -4912,7 +4912,7 @@
     },
     {
       "url": "https://gitee.com/yimi321/ymys/raw/master/yimi.jpg",
-      "error": "<urlopen error _ssl.c:1130: The handshake operation timed out>"
+      "error": "HTTP Error 423: Locked"
     },
     {
       "url": "http://14.103.129.80:999/奇迹云2kmax/qjy4k0125.jpg",
@@ -5104,7 +5104,7 @@
     },
     {
       "url": "https://www.xn--rgv465a.top/无界线路禁止贩卖",
-      "error": "HTTP Error 500: Internal Server Error"
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "url": "http://52pan.top:81/api/v3/file/get/174964/%E5%90%BE%E7%88%B1%E8%AF%84%E6%B5%8B.m3u?sign=rPssLoffquDXszCARt6UNF8MobSa1FA27XomzOluJBY%3D%3A0",
