@@ -4294,11 +4294,11 @@
     },
     {
       "url": "https://www.252035.xyz/z/FongMi.json",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://www.252035.xyz/p/jsm.json",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "http://ok213.top/tv",
